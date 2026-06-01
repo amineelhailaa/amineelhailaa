@@ -64,14 +64,6 @@ exploring new tools, and growing as a developer.
   <img src="https://img.shields.io/badge/ServiceNow-00A1E0"/>
 </p>
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amineelhailaa&show_icons=true&theme=algolia" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amineelhailaa&layout=compact&theme=algolia" height="180"/>
-</p>
 
 ---
 
